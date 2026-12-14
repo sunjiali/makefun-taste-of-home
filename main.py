@@ -1,4 +1,7 @@
-"""Taste of home: one line, one trick."""
+"""Taste of home: one line, one trick.
+
+Written for the make.fun one-line bounty; entry.txt holds the line.
+"""
 
 import os
 from pathlib import Path
